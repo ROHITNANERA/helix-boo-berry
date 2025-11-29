@@ -14,6 +14,8 @@ The original Helix Boo Berry is adored for its deep purple background, mint func
 - Full support for all popular languages (JavaScript, TypeScript, Go, Rust, Python, Markdown, etc.)
 
 ### Installation
+
+[![Install Helix Boo Berry](https://img.shields.io/badge/Install%20Helix%20Boo%20Berry-v1.0.0-blueviolet?style=for-the-badge&logo=visual-studio-code)](https://github.com/ROHITNANERA/helix-boo-berry/releases/download/1.0.0/helix-boo-berry-0.0.1.vsix)
 1. Open VS Code
 2. Go to Extensions (`Ctrl+Shift+X`)
 3. Search for **Helix Boo Berry**
