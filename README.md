@@ -1,16 +1,31 @@
-# helix-boo-berry README
+# Helix Boo Berry
 
-## Working with Markdown
+![Helix Boo Berry](https://raw.githubusercontent.com/ROHITNANERA/helix-boo-berry/main/screenshot.png)
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+**A faithful, pixel-perfect VS Code port of the legendary Helix “Boo Berry” theme — now with extra pop!**
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+The original Helix Boo Berry is adored for its deep purple background, mint functions, warm gold strings, and dreamy lavender text. This version keeps 100 % of that magic and adds one tiny improvement:  
+**control-flow keywords (`if`, `for`, `while`, `return`, `match`, etc.) now glow in a vibrant `#D67BFF` (or `#E399FF` if you prefer even more candy)** so your code feels alive and easier to scan.
 
-## For more information
+### Features
+- Exact Helix Boo Berry colors (background `#3A2A4D`, text `#C7B8E0`, functions `#7FC9AB`, strings `#E3C0A8`, types `#C78DFC`, etc.)
+- Vibrant control-flow keywords (optional — you can revert in one line)
+- Perfectly tuned UI colors (sidebar, status bar, activity bar, terminal)
+- Full support for all popular languages (JavaScript, TypeScript, Go, Rust, Python, Markdown, etc.)
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+### Installation
+1. Open VS Code
+2. Go to Extensions (`Ctrl+Shift+X`)
+3. Search for **Helix Boo Berry**
+4. Click Install → Reload → Enjoy the purple goodness
 
-**Enjoy!**
+### Screenshots
+*(coming right after publish — GitHub will show them automatically)*
+
+### Contributing
+Found a scope that looks off in your favorite language? Open an issue or PR.
+
+### License
+MIT © [ROHITNANERA](https://github.com/ROHITNANERA)
+
+Enjoy the berry bliss.
