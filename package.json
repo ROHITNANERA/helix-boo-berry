@@ -2,16 +2,22 @@
   "name": "helix-boo-berry",
   "displayName": "helix-boo-berry",
   "description": "same color theme as boo-berry in helix editor.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "rohitnanera",
   "license": "MIT",
   "engines": {
-    "vscode": "^1.106.1"
+    "vscode": "^1.104.0"
   },
   "categories": [
     "Themes"
   ],
-  "keywords": ["helix", "boo berry", "purple", "dark theme", "pop"],
+  "keywords": [
+    "helix",
+    "boo berry",
+    "purple",
+    "dark theme",
+    "pop"
+  ],
   "contributes": {
     "themes": [
       {

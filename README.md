@@ -24,6 +24,17 @@ The original Helix Boo Berry is adored for its deep purple background, mint func
 ### Screenshots
 *(coming right after publish — GitHub will show them automatically)*
 
+### Building from Source
+
+To build the VSIX file yourself:
+1. Install [Node.js](https://nodejs.org/)
+2. Run the build command:
+   ```bash
+   npx @vscode/vsce package
+   ```
+   This will generate `helix-boo-berry-0.0.1.vsix` in the current directory.
+
+
 ### Contributing
 Found a scope that looks off in your favorite language? Open an issue or PR.
 

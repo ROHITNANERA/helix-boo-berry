@@ -60,7 +60,10 @@
     },
     {
       "name": "Invalid",
-      "scope": ["invalid", "invalid.illegal"],
+      "scope": [
+        "invalid",
+        "invalid.illegal"
+      ],
       "settings": {
         "foreground": "#D678B5"
       }
@@ -97,20 +100,6 @@
         "foreground": "#C678FF"
       }
     },
-    // {
-    //   "name": "Keywords – all of them (control flow + declarations)",
-    //   "scope": [
-    //     "keyword",
-    //     "keyword.control",
-    //     "keyword.operator",
-    //     "storage.type",
-    //     "storage.modifier"
-    //   ],
-    //   "settings": {
-    //     "foreground": "#D678B5",
-    //     "fontStyle": "bold"
-    //   }
-    // },
     {
       "name": "Tag",
       "scope": [
@@ -144,7 +133,10 @@
     },
     {
       "name": "Other Variable, String Link",
-      "scope": ["support.other.variable", "string.other.link"],
+      "scope": [
+        "support.other.variable",
+        "string.other.link"
+      ],
       "settings": {
         "foreground": "#C7B8E0"
       }
@@ -251,22 +243,30 @@
     {
       "name": "Inserted / Deleted / Changed",
       "scope": "markup.inserted",
-      "settings": { "foreground": "#7FC9AB" }
+      "settings": {
+        "foreground": "#7FC9AB"
+      }
     },
     {
       "scope": "markup.deleted",
-      "settings": { "foreground": "#D678B5" }
+      "settings": {
+        "foreground": "#D678B5"
+      }
     },
     {
       "scope": "markup.changed",
-      "settings": { "foreground": "#E3C0A8" }
+      "settings": {
+        "foreground": "#E3C0A8"
+      }
     },
     {
       "name": "Regular Expressions & Escapes",
-      "scope": ["string.regexp", "constant.character.escape"],
+      "scope": [
+        "string.regexp",
+        "constant.character.escape"
+      ],
       "settings": {
         "foreground": "#E3C0A8"
-        // "foreground": "#7FC9AB"
       }
     },
     {
@@ -282,7 +282,10 @@
     },
     {
       "name": "Markdown Bold & Italic",
-      "scope": ["markup.bold", "markup.italic"],
+      "scope": [
+        "markup.bold",
+        "markup.italic"
+      ],
       "settings": {
         "foreground": "#C78DFC",
         "fontStyle": "bold italic"
@@ -290,7 +293,10 @@
     },
     {
       "name": "Markdown Link",
-      "scope": ["string.other.link", "markup.underline.link"],
+      "scope": [
+        "string.other.link",
+        "markup.underline.link"
+      ],
       "settings": {
         "foreground": "#C78DFC"
       }
